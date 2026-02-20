@@ -1,0 +1,94 @@
+:root{
+  --bg-gradient-start: #667EEA;
+  --bg-gradient-end: #764BA2;
+
+  --card-bg: #FFFFFF;
+  --title-color: #2D3142;
+
+  --input-bg: #F1F3F6;
+  --input-border: #C5CAD3;
+  --input-placeholder: #7A8599;
+  --focus-color: #667EEA;
+
+  --btn-save: #5C7AEA;
+  --btn-save-hover: #4E6AE0;
+
+  --btn-delete: #EF4B5A;
+  --btn-delete-hover: #E13B4A;
+
+  --btn-tab: #3D445B;
+  --btn-tab-hover: #2F3548;
+}
+
+body{
+    margin:0;
+    width:600px;
+    height:400px;
+    display:flex;
+    align-items:center; 
+    justify-content:center;
+    background:linear-gradient(
+        135deg,
+        var(--bg-gradient-start),
+        var(--bg-gradient-end)
+    );
+    font-family:"poppins",sans-serif;
+}
+.container {
+   width:80%;
+   background:var(--card-bg);
+   padding:5vmin;
+   border-radius:16px;
+   box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+#urlInput {
+    width:90%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:1px solid var(--input-border);
+    background: var(--input-bg);
+    font-size:14px;
+    /* placeholder-text-color:#7A8599; */
+    
+    outline:none;
+}
+#urlInput::placeholder {
+    color:var(--input-placeholder);
+}
+
+button {
+    width:30%;
+    padding : 12px;
+    border:none;
+    border-radius: 8px;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.2s ease;
+}
+button:hover {
+    transform:translateY(-2px);
+}
+
+#saveButton {
+    background:var(--btn-save);
+}   
+#saveButton:hover {
+    background:var(--btn-save-hover);
+}
+
+#deleteButton {
+    background:var(--btn-delete);
+}
+#deleteButton:hover {
+    background:var(--btn-delete-hover);
+}
+
+#tabButton {
+    background:var(--btn-tab);
+}
+#tabButton:hover {
+    background:var(--btn-tab-hover);
+}
+

@@ -1,0 +1,12 @@
+let myLeads = `["www.awesomelead.com"]`
+myLeads = JSON.parse(myLeads)
+console.log(typeof myLeads)
+// output is : object 
+or console.log(myLeads) give [www.awesomelead.com]
+
+// hence JSON.parse conver string to js object/variable
+and JSON.stringify() converts object to js  string.
+
+let myLeads = ["www.awesomelead.org"]
+myLeads = JSON.stringify(myLeads)
+console.log(typeof myLeads)
